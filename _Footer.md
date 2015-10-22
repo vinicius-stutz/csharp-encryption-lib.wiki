@@ -1,1 +1,1 @@
-[Author's website](http://www.vinicius-stutz.com/) - [Twitter](http://www.twitter.com/vinicius_stutz) - [Facebook](http://www.facebook.com/vinicius.stutz) - [GitHub](https://github.com/vinicius-stutz)
+[Twitter](http://www.twitter.com/vinicius_stutz) - [Facebook](http://www.facebook.com/vinicius.stutz) - [GitHub](https://github.com/vinicius-stutz)
