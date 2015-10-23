@@ -7,7 +7,7 @@ First, keep in mind that this project is a library to be referenced in applicati
 4. Add a reference to the project you want to use
 5. In your class, add a line `using Criptografia;`
 6. Create an instance of the class CryptService `CryptService crip = new CryptService(CryptProvider.DES);`
-7. In the parameter you can use any of the enumerators in CryptProvider
+7. In the parameter you can use any of the enumerators in [CryptProvider](https://github.com/vinicius-stutz/csharp.encryption/wiki/Encryption-Types-Supported) 
 8. Create a "key" like `crip.Key = "ANY_KEY_HERE";` (It can be any string)
 8. To encrypt a string do `crip.Criptografar("Your message");`
 9. Or, to remove encryption, do `crip.Descriptografar("Your encrypted message");`
